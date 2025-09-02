@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Розыгрыш игрушек</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Розыгрыш игрушек!🎁</h1>
+    <p>Выберите удобный способ входа, заполните анкету — и участвуйте в розыгрыше!</p>
+  </header>
+
+  <!-- Шаг 1: выбор способа входа -->
+  <section id="auth-methods">
+    <button class="auth-btn" data-method="google">Gooogle</button>
+    <button class="auth-btn" data-method="facebook">Яндекс</button>
+    <button class="auth-btn" data-method="tiktok">ВВК</button>
+    <button class="auth-btn" data-method="discord">Max</button>
+    <button class="auth-btn" data-method="email">По почте</button>
+  </section>
+  
+  <header>
+    <img src="images/labubu.jpg" alt="Выиграй игрушку" style="width: 100%; max-width: 500px; margin: 1rem auto; display: block;">
+  </header>
+
+  <!-- Шаг 2: форма анкеты (скрыта до выбора метода) -->
+  <section id="form-section" class="hidden">
+    <h2 id="chosen-method-title"></h2>
+
+    <form id="signup-form">
+      <label>
+        Почта или телефон
+        <input type="text" name="contact" required>
+      </label>
+
+      <label>
+        Пароль
+        <input type="password" name="password" required minlength="6">
+      </label>
+
+      <label>
+        Любимый персонаж/супергерой
+        <input type="text" name="address">
+      </label>
+
+      <label>
+        Любимый мультфильм/сказка 
+        <input type="text" name="school">
+      </label>
+
+      <label>
+        Есть ли у родителей карта СБЕРА?
+        <select name="dacha">
+          <option value="">— выберите —</option>
+          <option value="yes">Да</option>
+          <option value="no">Нет</option>
+          <option value="unknown">Не знаю</option>
+        </select>
+      </label>
+
+      <button type="submit">Участвовать!</button>
+    </form>
+    <button id="back-btn">← Вернуться к выбору</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
